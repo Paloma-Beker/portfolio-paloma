@@ -1,0 +1,176 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Rolagem suave ao clicar no menu */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f7fb;
+  color: #333;
+}
+
+/* Cabeçalho */
+header {
+  background: #0a66c2;
+  color: white;
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar h1 {
+  font-size: 1.8rem;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+.navbar a:hover {
+  opacity: 0.8;
+}
+
+/* Seções */
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 70px 20px;
+}
+
+.section h2 {
+  color: #0a66c2;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  border-bottom: 3px solid #0a66c2;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.section h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #084a91;
+}
+
+.section p,
+.section li {
+  font-size: 1.05rem;
+}
+
+.section ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+/* Cards do portfólio */
+.card {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  background: #0a66c2;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #084a91;
+}
+
+/* Mensagem de sucesso */
+#mensagem-sucesso {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+/* Informações de contato */
+.contact-info {
+  margin-top: 30px;
+  background: #eef4fb;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+
+/* Rodapé */
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    text-align: center;
+  }
+}
